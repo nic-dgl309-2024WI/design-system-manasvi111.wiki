@@ -27,7 +27,7 @@ Paul is the general manager of well known hotel and he wants to give plants to h
 ## Call to action
 * Increase the sales and revenue - Get your Greenary!
 * Enhance customer experience - Consult with our expert 
-* Community engagement - Join our garden community.
+* Community engagement - Join our evergreen community.
 * Optimize Inventory Management - Discover our fresh finds.
 
 ## Course Outline
@@ -35,12 +35,12 @@ Paul is the general manager of well known hotel and he wants to give plants to h
 1. Header
 * Name or Logo
 * Navigation Bar <br>
- - Home <br>
- - Product <br>
- - Gallery <br>
- - Our pillars <br>
- - About us <br>
- - Contact us <br>
+Home <br>
+Product <br>
+Gallery <br>
+Resources <br>
+About us <br>
+Contact us <br>
 2. Footer
 * Social links
 * Quick links 
@@ -55,28 +55,18 @@ Paul is the general manager of well known hotel and he wants to give plants to h
 
 2. Product
 * Most selling plants 
-Name
-Image
-Description
-Price
-CTA
 * Various categories 
-Name
-Image
-Description
-CTA
 
-3. Know our experts
-* Name
-* Image(Optionals)
-* Job role 
-* Working hours  
-* CTA
+3. Resources
+* News  
+* Events
 
-4. Testimonials
-* Name
-* Image
-* Feedback
+4. About us
+* Testimonials
+
+5. Contact us 
+* Social links
+* Location
  
 ###  Product Page
 * Up to date Inventory related announcement
@@ -86,18 +76,18 @@ CTA
 ### Gallery
 * Nursery Gallery
 
-### Our pillars
-* Name 
-* Image
-* Working hours
+### Resources
+* Blogs 
+* Upcoming events
 
 ### About us
 * Our history
-* Our vision
-* Our mission
+* Our vision and mission
+* Our Pillars
+* Testimonials
 
 ### Contact us
 * Contact form
 * Location
 * Contact Information
-* social links
+

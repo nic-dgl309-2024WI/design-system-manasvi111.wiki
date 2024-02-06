@@ -88,7 +88,7 @@ Paul is the general manager of a well-known hotel, and he wants to give plants t
 * Testimonials
 
 ### Contact us
-* Contact form
 * Location
 * Contact Information
+* Contact form
 

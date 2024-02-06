@@ -20,4 +20,5 @@
 * The formatting in User Persons.
 * CTAs for all the sections.
 * On Homepage, each section should have the CTA to direct the users on particular page.
+* Content is ranked in important from above to down in each page.
 * 

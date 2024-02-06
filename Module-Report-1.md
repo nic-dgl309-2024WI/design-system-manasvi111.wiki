@@ -34,7 +34,7 @@
 
 ## Reflection
 * The points which I learnt during the Module 1:
-  * Identify the business goals according to business structure and needs. Particularly thinking about what the business is doing and in the result what they want more.
+  * Identify the business goals according to business structure and needs. Particularly after thinking, what the business is doing and in the result what they want exactly.
   * Right format of writing the need statements. Which made really easy to think about it in the straight way.
   * Importance of order, where particular page and section should be. So that users can assume where the content is located which they are looking for.
   * After getting feedback slides, Got to know how particular things should be. Like, earlier I didn't have the clear picture of how content outline should be. But now I can confidently work on any project's documentations till which I have learnt.

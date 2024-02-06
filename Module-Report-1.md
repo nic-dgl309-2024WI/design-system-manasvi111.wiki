@@ -30,10 +30,10 @@
 * I designed some more CTA's according to the each section which is mentioned in the CTA section of the Content strategy.
 * In Contact us and about us page, make changes in the order of the content displaying according to the importance. Like, in the contact us page it was contact info, contact form and then location. After that I thought that client wants to increase the foot traffic so I put the location first before the form. because user can get the quick response just by contact information and location. and personally, I never use contact form. I prefer to contact them directly.
 * Changed the sitemap design with the changes I made in the Content outline.
-* Insert or remove the content in the course outline according to our client's content. I remove the our pillars and 
+* Insert or remove the content in the course outline according to our client's content. I remove the our pillars and add the different sections such as; gift and certificates, FAQ, Favorite website, Annette's Favorites and planting guidelines.
 
 ## Reflection
-* The Modules which I learnt during the Module 1:
+* The points which I learnt during the Module 1:
   * Identify the business goals according to business structure and needs. Particularly thinking about what the business is doing and in the result what they want more.
   * Right format of writing the need statements. Which made really easy to think about it in the straight way.
   * Importance of order, where particular page and section should be. So that users can assume where the content is located which they are looking for.

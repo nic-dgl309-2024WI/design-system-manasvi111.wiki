@@ -14,4 +14,10 @@
 7. Module 1 final report
 
 ## Feedback
+* Wiki should be formatted as given by giving proper heading tags.
+* All references to products and services are related to the our client: Outback Nursery.
+* Business Goals should be specific with Outback Nursery.
+* The formatting in User Persons.
+* CTAs for all the sections.
+* On Homepage, each section should have the CTA to direct the users on particular page.
 * 

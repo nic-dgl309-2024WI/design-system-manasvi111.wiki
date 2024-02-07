@@ -34,8 +34,7 @@ Paul is the general manager of a well-known hotel, and he wants to give plants t
 * Name or Logo
 * Navigation Bar 
      * Home 
-     * Product 
-     * Gallery 
+     * Product  
      * Resources 
      * About us 
      * Contact us 

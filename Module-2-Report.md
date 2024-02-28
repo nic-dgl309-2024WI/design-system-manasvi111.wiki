@@ -22,17 +22,27 @@
 ## Revisions
 
 * Remove the universal content (main navbar and side navbar) from the about me page.
-* Now, the user can identify that this is the active page, by being on the home page as "Design-system" has active identifier.
-* For the Hover state, used the darker shade so it can meet the requirements of hover state accessibility.
-* Update the colors of the website according to the client's needs and chose more seamless colors.
-* Add more classes for the colors as per the requirements like, I added more classes and variables for the Hover state for navbar and CTA both and background and text classes for each section.
-* There is white color which is using for two uses so I separated the class names according to both uses.
-* Displayed the clear description of the each color and it's use so that user can understand easily 
+* Now, the user can identify that this is the active page by being on the home page as "Design-System" has an active identifier.
+* For the hover state, use the darker shade so it can meet the requirements of hover state accessibility.
+* Update the colors of the website according to the client's needs and choose more seamless colors.
+* Add more classes for the colors as per the requirements. For example, I added more classes and variables for the hover state for the navbar and CTA, as well as background and text classes for each section.
+* There is a white color that is used for two uses(background color and text color), so I separated the class names according to both uses.
+* Displayed a clear description of each color and its use so that the user can understand easily.
+* Changed the heading fonts, which can be appropriate for the client's needs.
+* Changed the body text fonts as well, which can be considered accessible as well.
+* Increased the utility classes on the basis of the new variables and required classes.
+* Create new variables for each property for both colors and typography.
+* Add comments to each and every ruleset to describe it accurately.
+* Use BEM correctly and consistently throughout the CSS file. 
 
 ## Reflection
 
-* The points that I learned during Module 1:
-  * Identify the business goals according to the business structure and needs. Particularly after thinking about what the business is doing and, as a result, what they want exactly.
-  * The right format for writing the need statements. Which made it really easy to think about it the straight way.
-  * Importance of order: where a particular page and section should be. So that users can assume where the content is located that they are looking for.
-  * After getting feedback slides, I got to know how particular things should be. Like earlier, I didn't have a clear picture of what the content outline should be. But now I can confidently work on any project's documentation, which I have learned.
+* The points that I learned during Module 2:
+   * Identify the proper colors according to the business and display those in unique form with the success ratio (so it can be proven and can be easy while making decisions).
+   * Active state is important; it doesn't matter if it is the logo of the website or any other link, but while on that page, it should be active, so it will be easy for the user to determine on which page they are browsing at any given time.
+   * Color selection involves analyzing its saturation, tint, neutrality, and every other state of the color to determine what the business needs and choose accordingly.
+   * The importance of font selection while considering the needs of the accessible as well.
+   * Fonts we generally use on any website; we never think about their accessibility or any other factors, but in this module, we got to learn about the differences that we need to look at by choosing multiple font families for multiple uses. 
+   * After getting feedback slides, I got to know how particular things should be. Like earlier, I didn't have a clear picture of what the content outline should be. But now I can confidently work on any project's documentation, which I have learned.
+   * We know the importance of the code comments, but sometimes we assume that there is no comment needed, but in this module, it got reminded one more time.
+  * Universal variables and utility classes can make work go smoothly, which I learned in this module.

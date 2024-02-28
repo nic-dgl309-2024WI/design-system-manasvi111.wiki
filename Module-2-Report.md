@@ -26,7 +26,8 @@
 * For the Hover state, used the darker shade so it can meet the requirements of hover state accessibility.
 * Update the colors of the website according to the client's needs and chose more seamless colors.
 * Add more classes for the colors as per the requirements like, I added more classes and variables for the Hover state for navbar and CTA both and background and text classes for each section.
-* Insert or remove the content in the course outline according to our client's content. I remove our pillars and add the different sections, such as gift and certificates, FAQ, favorite website, Annette's favorites, and planting guidelines.
+* There is white color which is using for two uses so I separated the class names according to both uses.
+* Displayed the clear description of the each color and it's use so that user can understand easily 
 
 ## Reflection
 

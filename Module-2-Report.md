@@ -21,11 +21,11 @@
 
 ## Revisions
 
-* In the user personas and content outline, some headings and formats weren't as they were asked for, so I made a change in the headings of the user personas and in the universal content of the content outline.
-* On the Resources and About Us page, the content wasn't completely related to our client. So we made changes that were specific to our client.
-* Remove one of the business goals that wasn't specific to the Outback Nursery; it was general for any gardening nursery regarding online sales. which was "Optimize Inventory Management.".
-* I designed some more CTA's according to each section that is mentioned in the CTA section of the content strategy.
-* On the Contact Us and About Us pages, make changes in the order of the content displayed according to its importance. Like, on the contact us page, it was contact info, contact form, and then location. After that, I thought that the client wanted to increase foot traffic, so I put the location first before the form. because the user can get a quick response just by providing contact information and location. and personally, I never use the contact form. I prefer to contact them directly. I changed the sitemap design with the changes I made to the content outline.
+* Remove the universal content (main navbar and side navbar) from the about me page.
+* Now, the user can identify that this is the active page, by being on the home page as "Design-system" has active identifier.
+* For the Hover state, used the darker shade so it can meet the requirements of hover state accessibility.
+* Update the colors of the website according to the client's needs and chose more seamless colors.
+* Add more classes for the colors as per the requirements like, I added more classes and variables for the Hover state for navbar and CTA both and background and text classes for each section.
 * Insert or remove the content in the course outline according to our client's content. I remove our pillars and add the different sections, such as gift and certificates, FAQ, favorite website, Annette's favorites, and planting guidelines.
 
 ## Reflection

@@ -5,45 +5,41 @@
 3. Module 3 presentation
 
 ## Feedback
-* About me page doesn't meet the requirements.
-* Color's page was confusing as there were some information missing.
-* No vertical spacing on color's page.
+* The About Me page doesn't meet the requirements.
+* Colour's page was confusing as there was some information missing.
+* There is no vertical spacing on colour's page.
 * Classes are missing namespaces.
-* There wasn't containers page displayed.
-* On wireframes, Containers were missing.
-* Written as heading, subheading instead of actual headings and subheading.
-* No pagination used.
-* Announcements section didn't require the whole specific section.
-* On gifts certificates section, CTA and choice of image component need to be changed.
-* No breadcrumbs used in entire wireframe. 
-* Content regarding deliveries, was missing. 
-* Hero section's CTA should be change.
-* Guidelines section's CTA also need to be changed.
+* There wasn't a container page displayed.
+* On wireframes, containers were missing.
+* Written as a heading or subheading instead of actual headings and subheadings.
+* No pagination is used.
+* The announcements section didn't require the whole specific section.
+* In the gift certificates section, the CTA and choice of image component need to be changed.
+* No breadcrumbs are used in the entire wireframe. 
+* Content regarding deliveries was missing. 
+* The Hero section's CTA should be changed.
+* The Guidelines section's CTA also needs to be changed.
 
 ## Revisions
-
-* Update the About Me page to make sure it meets all the specified requirements like, All the content on center ,applied containers & padding to that page.
-* Now, In about me page I used flex to display skills and favorite tools.
-* On Color's page, I gave vertical padding between two swatches to increase readability and add class names on that.
+* Update the About Me page to make sure it meets all the specified requirements, like all the content in the center, applied containers, and padding on that page.
+* Now, in the About Me page, I used Flex to display skills and favourite tools.
+* On Colour's page, I gave vertical padding between two swatches to increase readability and added class names to that.
 * Make sure that class names have proper namespaces to avoid confusion.
-* For the container's page I added all the required classes and make sure it is visible to view.
-* Include Containers on wireframe so that it can give convenient view to user. 
-* Displayed proper headings and sub headings on wireframes.
-* Include pagination on my hero section below the carousel.
-* Removed specific section for the announcements and placed that one line above top navbar.
-* Revised the CTA for gift and certificates and used icon instead of the image in this section for better engagement.
-* Update the CTA for Hero section and guidelines section to avoid the confusion of the purpose.
-* Used breadcrumbs for each and every section to give proper navigation to the user. 
-* Used other missing components like map in my visit us section.
+* For the container's page, I added all the required classes and made sure it was visible to view.
+* Include containers on the wireframe so that it can provide a convenient view to the user. displayed proper headings and subheadings on wireframes.
+* Include pagination in the hero section below the carousel.
+* Removed a specific section for the announcements and placed that one line above the top navigation bar.
+* Revised the CTA for gifts and certificates and used an icon instead of an image in this section for better engagement.
+* Update the CTA for Hero section and guidelines section to avoid confusion about the purpose.
+* Used breadcrumbs for each and every section to give proper navigation to the user.
+* I used other missing components, like a map, in my Visit Us section.
 
 ## Reflection
 
-* The points that I learned during Module 2:
-   * Identify the proper colors according to the business and display those in unique form with the success ratio (so it can be proven and can be easy while making decisions).
-   * Active state is important; it doesn't matter if it is the logo of the website or any other link, but while on that page, it should be active, so it will be easy for the user to determine on which page they are browsing at any given time.
-   * Color selection involves analyzing its saturation, tint, neutrality, and every other state of the color to determine what the business needs and choose accordingly.
-   * The importance of font selection while considering the needs of the accessible as well.
-   * Fonts we generally use on any website; we never think about their accessibility or any other factors, but in this module, we got to learn about the differences that we need to look at by choosing multiple font families for multiple uses. 
-   * After getting feedback slides, I got to know how particular things should be. Like earlier, I didn't have a clear picture of what the content outline should be. But now I can confidently work on any project's documentation, which I have learned.
-   * We know the importance of the code comments, but sometimes we assume that there is no comment needed, but in this module, it got reminded one more time.
-  * Universal variables and utility classes can make work go smoothly, which I learned in this module.
+* The points that I learned during Module 3:
+  * I got to know about the importance of spacing throughout the entire website to make sure it looks the same overall. 
+  * Choosing the right CTA to increase engagement is really crucial for any website, and this course taught me that in a really appropriate way.
+  * Displaying all the important information to the user is also very important to gain trust and transparency between them, and when information is missed, we can lose many things, like sales, the trust of the customers, or repeat business.
+  * The importance of wireframes is to make sure everything goes according to what we planned and to increase the visual appeal of our website.
+  * The importance of little things that we often miss, like breadcrumbs, is to make it easy for the user to get to know exactly where they are on the website. 
+  * Paginations to let the user know how much other content is there behind the single thing.

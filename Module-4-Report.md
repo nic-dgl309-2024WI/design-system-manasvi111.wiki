@@ -45,3 +45,6 @@
 
   * How are you feeling about your project overall? Any concerns?
      * I am feeling good because it's an kind of achievement that I created 2 different sites in short period of time.
+
+## Bonus Work
+* Changed the color page according to real color palate used while developing the website.

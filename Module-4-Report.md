@@ -7,6 +7,7 @@
 ## Feedback
 * All button's width was inconsistent throughout the webpage.
 * The most selling plants/services section's cards was looking broad in the larger screens.
+* In the same section the shrubs images need to be change.
 * In our category section, The pop up had only image without any description.
 * Contact us section has too many unwanted space.
 * The padding and margin was inconsistent throughout the webpage.
@@ -18,6 +19,7 @@
 ## Revisions
 * I tried to make the width of the buttons look consistent throughout the webpage in both desktop and mobile view.
 * Add a new media query larger screens just to make it look similar to other web sizes.
+* Change the shrub's image as advised.
 * I updated the popup layout and I added the description of that category along with image.
 * The contact us page has too many white spaces so instead of rectangle I used square just to avoid those spaces.
 * Used margin and padding utilities classes in all the sections so that it can give consistent look through out the webpage in both sites.

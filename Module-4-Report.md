@@ -30,3 +30,18 @@
 * The points that I learned during Module 4:
   * I got to know about the importance of spacing throughout the entire website to make sure it looks the same overall. 
   * The importance of BEM name spacing and the flexibility of using utility classes I got to know in this module while working on them properly.
+* Given Question's Answers:
+  * What did you learn?
+     * I got to know about different aspects for the entire projects like how the design system of each project works along with the actual one and it's importance. Secondly, the importance of consistent spacing and margins to look it better and professional. I got the answer of "Why" the flow of the website and visual appeal of the website should be decided earlier?
+
+  * What would you do differently?
+     * From the next project I will try do everything which I learnt from starting. But for this particular project the one thing I should've done from starting that was using BEM and name spacing.
+
+  * Was anything unclear in the instructions?
+     * No, Everything is pretty clear in descriptive manner so I didn't find anything hard to understand.
+
+  * Did anything really ‘click’ for you in this part of your project?
+     * Yes, So many little things can affect the entire look of the webpage and it can eventually create the negative impression as well.
+
+  * How are you feeling about your project overall? Any concerns?
+     * I am feeling good because it's an kind of achievement that I created 2 different sites in short period of time.
